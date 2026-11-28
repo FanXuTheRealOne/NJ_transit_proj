@@ -1,0 +1,7 @@
+# large data: download from Kaggle and rebuild with merged/merge.py
+*.zip
+merged/*.csv
+merged/*.csv.gz
+path/path_realtime.csv
+.ipynb_checkpoints/
+__pycache__/
