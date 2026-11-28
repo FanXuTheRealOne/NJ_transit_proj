@@ -6,8 +6,6 @@ A data mining class project (Course 513, final project). We took two years of re
 
 Short answer: **weather matters, but a lot less than you'd think.** Heavy rain, freezing cold and summer heat all make delays more likely, but whether *your* train is late depends much more on which line it's on, what time it leaves and how long the trip is.
 
-**中文简介：** 这是一门数据挖掘课的期末项目。我们把 2018–2020 年 NJ Transit 43.8 万趟列车的到站记录和纽瓦克机场的逐小时天气对上，训练了 10 种分类模型，预测一趟车会不会晚点超过 5 分钟。结论：下大雨、太冷、太热时晚点确实更多，但"哪一趟车会晚点"主要取决于线路、发车时间和行程长度，天气只占一小部分。
-
 ---
 
 ## What we predicted
@@ -154,7 +152,7 @@ merged/merge.py                   builds the train-run table from Kaggle + NOAA 
 weather/                          NOAA hourly and daily weather at Newark Airport
 njt_official/                     NJ Transit monthly on-time and cancellation stats
 path/                             PATH real-time collector script and a sample response
-docs/data_sources_zh.md           notes on every data source (in Chinese)
+docs/data_sources.md              notes on every data source and how they were joined
 ```
 
 ## References

@@ -1,5 +1,5 @@
-# 每 60 秒抓一次 PATH 实时到站数据，追加到 path_realtime.csv
-# 运行: python path_collector.py   (建议放在一直开着的电脑或免费云主机上跑几周)
+# Polls the PATH real-time arrivals feed every 60 seconds and appends rows to path_realtime.csv
+# Run: python path_collector.py   (leave it running for a few weeks on an always-on machine or a small cloud VM)
 import requests, csv, time, os, datetime
 URL = "https://www.panynj.gov/bin/portauthority/ridepath.json"
 OUT = "path_realtime.csv"
