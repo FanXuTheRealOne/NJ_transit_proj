@@ -138,7 +138,7 @@ python merged/merge.py archive.zip \
 jupyter notebook Final_Project_NJT_Weather.ipynb
 ```
 
-Don't want to run anything? `Final_Project_NJT_Weather.html` is the notebook with all outputs and charts, viewable in any browser, and `Final_Project_Report.docx` is the written report (with a slide outline).
+Don't want to run anything? `Final_Project_NJT_Weather.html` is the notebook with all outputs and charts, viewable in any browser, `Final_Project_Report.docx` is the written report, and `Final_Presentation.pptx` (or the `.pdf`) is the deck we present in class (speaker notes are in the pptx).
 
 Everything uses `random_state = 42`, so you should get the same numbers.
 
@@ -148,6 +148,7 @@ Everything uses `random_state = 42`, so you should get the same numbers.
 Final_Project_NJT_Weather.ipynb   main notebook: EDA, models, comparison, SHAP
 Final_Project_NJT_Weather.html    same notebook, rendered with all outputs
 Final_Project_Report.docx         written report + slide outline + references
+Final_Presentation.pptx           final presentation slides (with speaker notes), PDF copy next to it
 merged/merge.py                   builds the train-run table from Kaggle + NOAA data
 weather/                          NOAA hourly and daily weather at Newark Airport
 njt_official/                     NJ Transit monthly on-time and cancellation stats
